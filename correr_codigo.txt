@@ -1,0 +1,6 @@
+python -m streamlit run app.py para correr el codigo 
+
+pip install -r requirements para las dependencias 
+
+streamlit run app.py otro modo de correr el codigo 
+
